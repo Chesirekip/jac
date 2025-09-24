@@ -9,3 +9,7 @@ with entry {
 with entry {
    print ("test jac3");
 }
+
+with entry {
+   print ("test jac4");
+}
